@@ -26,22 +26,17 @@ public class ApplicationReadyEventHandler {
             CheckInQuestion.of("¿Cómo descansó anoche?", WARM),
             CheckInQuestion.of("¿Qué tal amaneció hoy?", WARM),
             CheckInQuestion.of("¿Cómo está su ánimo esta mañana?", WARM),
-            CheckInQuestion.of("¿Se siente con energía hoy?", CHEERFUL),
-            CheckInQuestion.of("¿Qué le gustaría hacer hoy?", CHEERFUL),
-            CheckInQuestion.of("¿Habló hoy con alguien que quiere?", WARM),
-            CheckInQuestion.of("¿Qué fue lo mejor de ayer?", REFLECTIVE),
-            CheckInQuestion.of("¿Hay algo que le preocupe hoy?", REFLECTIVE),
-            CheckInQuestion.of("¿Disfrutó de su desayuno?", CHEERFUL),
-            CheckInQuestion.of("¿Salió a caminar o tomó un poco de sol?", CHEERFUL),
-            CheckInQuestion.of("¿Qué recuerdo bonito vino hoy a su mente?", REFLECTIVE),
             CheckInQuestion.of("¿Cómo se siente su cuerpo hoy?", WARM),
-            CheckInQuestion.of("¿Tiene ganas de conversar hoy?", WARM),
-            CheckInQuestion.of("¿Qué le hizo sonreír recientemente?", CHEERFUL),
-            CheckInQuestion.of("¿Hay algo que necesite hoy?", REFLECTIVE),
-            CheckInQuestion.of("¿Escuchó música o vio algo que le gustara?", CHEERFUL),
-            CheckInQuestion.of("¿Por qué cosa se siente agradecido hoy?", REFLECTIVE),
+            CheckInQuestion.of("¿Cómo se siente de salud hoy?", WARM),
             CheckInQuestion.of("¿Cómo pasó la tarde de ayer?", WARM),
-            CheckInQuestion.of("¿Qué planes tiene para esta semana?", CHEERFUL));
+            CheckInQuestion.of("¿Cómo está su energía hoy?", CHEERFUL),
+            CheckInQuestion.of("¿Qué tal empezó su día?", CHEERFUL),
+            CheckInQuestion.of("¿Qué tal estuvo su desayuno?", CHEERFUL),
+            CheckInQuestion.of("¿Qué tal anda su apetito hoy?", CHEERFUL),
+            CheckInQuestion.of("¿Cómo va su semana?", CHEERFUL),
+            CheckInQuestion.of("¿Cómo le fue ayer?", REFLECTIVE),
+            CheckInQuestion.of("¿Cómo se ha sentido estos últimos días?", REFLECTIVE),
+            CheckInQuestion.of("¿Cómo se siente por dentro hoy?", REFLECTIVE));
 
     private final CheckInQuestionRepository checkInQuestionRepository;
 
